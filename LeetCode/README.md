@@ -4,8 +4,8 @@
 
 ## Progress
 
-- **Total solved:** 92
-- **Easy:** 27 &nbsp;·&nbsp; **Medium:** 61 &nbsp;·&nbsp; **Hard:** 4
+- **Total solved:** 93
+- **Easy:** 27 &nbsp;·&nbsp; **Medium:** 61 &nbsp;·&nbsp; **Hard:** 5
 - **Current streak:** 2 day(s) &nbsp;·&nbsp; **Longest:** 8
 
 ## Solutions
@@ -39,6 +39,7 @@
 | 72 | [Edit Distance](Medium/Edit%20Distance/72.%20Edit%20Distance.java) | Medium | java | 2026-11-29 |
 | 74 | [Search a 2D Matrix](Medium/Search%20a%202D%20Matrix/74.%20Search%20a%202D%20Matrix.java) | Medium | java | 2026-09-04 |
 | 75 | [Sort Colors](Medium/Sort%20Colors/75.%20Sort%20Colors.java) (2 solutions) | Medium | java | 2026-10-31 |
+| 76 | [Minimum Window Substring](Hard/Minimum%20Window%20Substring/76.%20Minimum%20Window%20Substring.java) | Hard | java | 2026-11-29 |
 | 78 | [Subsets](Medium/Subsets/78.%20Subsets.java) | Medium | java | 2026-11-22 |
 | 81 | [Search in Rotated Sorted Array II](Medium/Search%20in%20Rotated%20Sorted%20Array%20II/81.%20Search%20in%20Rotated%20Sorted%20Array%20II.java) | Medium | java | 2026-07-17 |
 | 88 | [Merge Sorted Array](Easy/Merge%20Sorted%20Array/88.%20Merge%20Sorted%20Array.java) | Easy | java | 2026-10-30 |
