@@ -4,8 +4,8 @@
 
 ## Progress
 
-- **Total solved:** 93
-- **Easy:** 27 &nbsp;·&nbsp; **Medium:** 61 &nbsp;·&nbsp; **Hard:** 5
+- **Total solved:** 94
+- **Easy:** 27 &nbsp;·&nbsp; **Medium:** 62 &nbsp;·&nbsp; **Hard:** 5
 - **Current streak:** 2 day(s) &nbsp;·&nbsp; **Longest:** 8
 
 ## Solutions
@@ -32,6 +32,7 @@
 | 34 | [Find First and Last Position of Element in Sorted Array](Medium/Find%20First%20and%20Last%20Position%20of%20Element%20in%20Sorted%20Array/34.%20Find%20First%20and%20Last%20Position%20of%20Element%20in%20Sorted%20Array.java) | Medium | java | 2026-07-13 |
 | 35 | [Search Insert Position](Easy/Search%20Insert%20Position/35.%20Search%20Insert%20Position.java) | Easy | java | 2026-07-13 |
 | 48 | [Rotate Image](Medium/Rotate%20Image/48.%20Rotate%20Image.java) (2 solutions) | Medium | java | 2026-11-07 |
+| 49 | [Group Anagrams](Medium/Group%20Anagrams/49.%20Group%20Anagrams.java) | Medium | java | 2026-11-29 |
 | 53 | [Maximum Subarray](Medium/Maximum%20Subarray/53.%20Maximum%20Subarray.java) (5 solutions) | Medium | java | 2026-11-05 |
 | 54 | [Spiral Matrix](Medium/Spiral%20Matrix/54.%20Spiral%20Matrix.java) (3 solutions) | Medium | java | 2026-11-09 |
 | 56 | [Merge Intervals](Medium/Merge%20Intervals/solution-2/56.%20Merge%20Intervals.java) (2 solutions) | Medium | java | 2026-11-22 |
