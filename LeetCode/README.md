@@ -26,7 +26,7 @@
 | 20 | [Valid Parentheses](Easy/Valid%20Parentheses/20.%20Valid%20Parentheses.java) | Easy | java | 2026-09-24 |
 | 21 | [Merge Two Sorted Lists](Easy/Merge%20Two%20Sorted%20Lists/21.%20Merge%20Two%20Sorted%20Lists.java) | Easy | java | 2026-07-06 |
 | 25 | [Reverse Nodes in k-Group](Hard/Reverse%20Nodes%20in%20k-Group/25.%20Reverse%20Nodes%20in%20k-Group.java) | Hard | java | 2026-07-12 |
-| 26 | [Remove Duplicates from Sorted Array](Easy/Remove%20Duplicates%20from%20Sorted%20Array/26.%20Remove%20Duplicates%20from%20Sorted%20Array.java) | Easy | java | 2026-09-03 |
+| 26 | [Remove Duplicates from Sorted Array](Easy/Remove%20Duplicates%20from%20Sorted%20Array/26.%20Remove%20Duplicates%20from%20Sorted%20Array.java) (2 solutions) | Easy | java | 2026-12-23 |
 | 31 | [Next Permutation](Medium/Next%20Permutation/31.%20Next%20Permutation.java) (3 solutions) | Medium | java | 2026-11-09 |
 | 33 | [Search in Rotated Sorted Array](Medium/Search%20in%20Rotated%20Sorted%20Array/optimal/33.%20Search%20in%20Rotated%20Sorted%20Array.java) (4 solutions) | Medium | java | 2026-11-21 |
 | 34 | [Find First and Last Position of Element in Sorted Array](Medium/Find%20First%20and%20Last%20Position%20of%20Element%20in%20Sorted%20Array/34.%20Find%20First%20and%20Last%20Position%20of%20Element%20in%20Sorted%20Array.java) | Medium | java | 2026-07-13 |
