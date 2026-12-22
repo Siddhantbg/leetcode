@@ -6,7 +6,7 @@
 
 - **Total solved:** 94
 - **Easy:** 27 &nbsp;·&nbsp; **Medium:** 62 &nbsp;·&nbsp; **Hard:** 5
-- **Current streak:** 2 day(s) &nbsp;·&nbsp; **Longest:** 8
+- **Current streak:** 1 day(s) &nbsp;·&nbsp; **Longest:** 8
 
 ## Solutions
 
@@ -58,7 +58,7 @@
 | 160 | [Intersection of Two Linked Lists](Easy/Intersection%20of%20Two%20Linked%20Lists/160.%20Intersection%20of%20Two%20Linked%20Lists.java) | Easy | java | 2026-07-11 |
 | 162 | [Find Peak Element](Medium/Find%20Peak%20Element/162.%20Find%20Peak%20Element.java) | Medium | java | 2026-09-08 |
 | 165 | [Compare Version Numbers](Medium/Compare%20Version%20Numbers/165.%20Compare%20Version%20Numbers.java) | Medium | java | 2026-07-06 |
-| 167 | [Two Sum II - Input Array Is Sorted](Medium/Two%20Sum%20II%20-%20Input%20Array%20Is%20Sorted/167.%20Two%20Sum%20II%20-%20Input%20Array%20Is%20Sorted.java) | Medium | java | 2026-10-16 |
+| 167 | [Two Sum II - Input Array Is Sorted](Medium/Two%20Sum%20II%20-%20Input%20Array%20Is%20Sorted/167.%20Two%20Sum%20II%20-%20Input%20Array%20Is%20Sorted.java) (2 solutions) | Medium | java | 2026-12-23 |
 | 169 | [Majority Element](Easy/Majority%20Element/169.%20Majority%20Element.java) (3 solutions) | Easy | java | 2026-10-31 |
 | 189 | [Rotate Array](Medium/Rotate%20Array/189.%20Rotate%20Array.java) | Medium | java | 2026-09-03 |
 | 198 | [House Robber](Medium/House%20Robber/198.%20House%20Robber.java) (2 solutions) | Medium | java | 2026-11-24 |
@@ -102,4 +102,4 @@
 | 1552 | [Magnetic Force Between Two Balls](Medium/Magnetic%20Force%20Between%20Two%20Balls/1552.%20Magnetic%20Force%20Between%20Two%20Balls.java) | Medium | java | 2026-08-04 |
 | 2149 | [Rearrange Array Elements by Sign](Medium/Rearrange%20Array%20Elements%20by%20Sign/2149.%20Rearrange%20Array%20Elements%20by%20Sign.java) (4 solutions) | Medium | java | 2026-11-02 |
 
-_Last updated: 2026-11-29_
+_Last updated: 2026-12-23_
