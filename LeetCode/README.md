@@ -6,7 +6,7 @@
 
 - **Total solved:** 94
 - **Easy:** 27 &nbsp;·&nbsp; **Medium:** 62 &nbsp;·&nbsp; **Hard:** 5
-- **Current streak:** 1 day(s) &nbsp;·&nbsp; **Longest:** 8
+- **Current streak:** 2 day(s) &nbsp;·&nbsp; **Longest:** 8
 
 ## Solutions
 
@@ -43,7 +43,7 @@
 | 76 | [Minimum Window Substring](Hard/Minimum%20Window%20Substring/76.%20Minimum%20Window%20Substring.java) | Hard | java | 2026-11-29 |
 | 78 | [Subsets](Medium/Subsets/78.%20Subsets.java) | Medium | java | 2026-11-22 |
 | 81 | [Search in Rotated Sorted Array II](Medium/Search%20in%20Rotated%20Sorted%20Array%20II/81.%20Search%20in%20Rotated%20Sorted%20Array%20II.java) | Medium | java | 2026-07-17 |
-| 88 | [Merge Sorted Array](Easy/Merge%20Sorted%20Array/88.%20Merge%20Sorted%20Array.java) | Easy | java | 2026-10-30 |
+| 88 | [Merge Sorted Array](Easy/Merge%20Sorted%20Array/88.%20Merge%20Sorted%20Array.java) (2 solutions) | Easy | java | 2026-12-24 |
 | 118 | [Pascal's Triangle](Easy/Pascal's%20Triangle/solution-2/118.%20Pascal's%20Triangle.java) (4 solutions) | Easy | java | 2026-11-09 |
 | 119 | [Pascal's Triangle II](Easy/Pascal's%20Triangle%20II/119.%20Pascal's%20Triangle%20II.java) (2 solutions) | Easy | java | 2026-11-09 |
 | 125 | [Valid Palindrome](Easy/Valid%20Palindrome/125.%20Valid%20Palindrome.java) | Easy | java | 2026-09-24 |
@@ -102,4 +102,4 @@
 | 1552 | [Magnetic Force Between Two Balls](Medium/Magnetic%20Force%20Between%20Two%20Balls/1552.%20Magnetic%20Force%20Between%20Two%20Balls.java) | Medium | java | 2026-08-04 |
 | 2149 | [Rearrange Array Elements by Sign](Medium/Rearrange%20Array%20Elements%20by%20Sign/2149.%20Rearrange%20Array%20Elements%20by%20Sign.java) (4 solutions) | Medium | java | 2026-11-02 |
 
-_Last updated: 2026-12-23_
+_Last updated: 2026-12-24_
