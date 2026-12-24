@@ -13,7 +13,7 @@ class Solution {
         int idx=m+n-1;
 
         while(i>=0 && j>=0){
-           
+           //ulta jaa rhe, toh biggest element ke liye filter kro
             if(nums1[i]>nums2[j]){
                 nums1[idx]=nums1[i];
                 i--;     
